@@ -1,0 +1,16 @@
+{
+  "name": "vaeon-code",
+  "version": "0.1.0",
+  "description": "Agentic coding tool for your terminal.",
+  "type": "module",
+  "bin": { "vaeon": "dist/cli.js" },
+  "files": ["dist", "README.md"],
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "dev": "node --experimental-strip-types src/cli.ts",
+    "build": "tsc",
+    "feed": "node scripts/build-feed.mjs --source both --group"
+  },
+  "devDependencies": { "typescript": "^5.8.0", "@types/node": "^22.0.0" },
+  "license": "MIT"
+}
