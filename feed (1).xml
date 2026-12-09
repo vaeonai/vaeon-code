@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://github.com/vaeonai/vaeon-code/blob/main/CHANGELOG.md</id>
+  <title>Vaeon Code Changelog</title>
+  <subtitle>Release notes for Vaeon Code</subtitle>
+  <author><name>Vaeon</name></author>
+  <link rel="alternate" type="text/html" href="https://github.com/vaeonai/vaeon-code/blob/main/CHANGELOG.md"/>
+  <link rel="self" type="application/atom+xml" href="https://raw.githubusercontent.com/vaeonai/vaeon-code/main/feed.xml"/>
+  <updated>2026-12-09T00:00:00Z</updated>
+  <entry>
+    <id>https://github.com/vaeonai/vaeon-code/releases/tag/v0.1.0</id>
+    <title>Vaeon Code v0.1.0</title>
+    <link rel="alternate" type="text/html" href="https://github.com/vaeonai/vaeon-code/releases/tag/v0.1.0"/>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <content type="html">&lt;p&gt;• Created the Vaeon Code repository&lt;/p&gt;
+&lt;p&gt;• Added README with install instructions for macOS, Linux, Windows and Termux&lt;/p&gt;
+&lt;p&gt;• Added animated terminal demo and banner&lt;/p&gt;
+&lt;p&gt;• Added changelog and Atom feed generator&lt;/p&gt;</content>
+  </entry>
+</feed>
